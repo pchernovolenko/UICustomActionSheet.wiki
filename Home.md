@@ -10,7 +10,7 @@ Simply init UICustomActionSheet object in same way you do with UIActionSheet:
 
     UICustomActionSheet *actionSheet = [[UICustomActionSheet alloc] initWithTitle:@"Hello World" delegate:self buttonTitles:@[@"Bottom button",@"Top button"]];
 
-To present UICustomActionSheet in the view you may use the same method as in UIActionSheet:
+To present UICustomActionSheet in the view, you may use the same method as in UIActionSheet:
 
     [actionSheet showInView:self.view];
 
