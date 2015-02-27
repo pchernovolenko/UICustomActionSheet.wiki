@@ -54,13 +54,13 @@ Feel free to set `nil` for `title` if you don't want it to be shown in your Acti
 ###Title and subtitle font size 
 
 
-`subtitle` - subtitle text. It will doesn't effect if it's `nil`
+`subtitle` - subtitle text. It doesn't effect if it's `nil`
 
 
 `subtitleFontSize` - `float` value for subtitle text font size. The default value is `14.0`
 
 
-`title` - main title text. It will doesn't effect if it's `nil`
+`title` - main title text. It doesn't effect if it's `nil`
 
 
 `titleFontSize` - `float` value for title text font size. The default value is `22.0`
