@@ -6,7 +6,7 @@ Fully customizable `UIActionSheet` replacement. Compatible with iOS 7 and 8.
 ##How to use
 
 
-Simply init UICustomActionSheet object in same way you do with UIActionSheet:
+Simply init UICustomActionSheet object in the same way you do with UIActionSheet:
 
     UICustomActionSheet *actionSheet = [[UICustomActionSheet alloc] initWithTitle:@"Hello World" delegate:self buttonTitles:@[@"Bottom button",@"Top button"]];
 
