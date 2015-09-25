@@ -1,3 +1,6 @@
+![untitled](https://cloud.githubusercontent.com/assets/7644394/10099348/702f0b2e-6391-11e5-9c82-dc30d84489e6.gif)
+
+
 #UICustomActionSheet
 
 Fully customizable `UIActionSheet` replacement. Compatible with iOS 7 and 8.
@@ -5,7 +8,6 @@ Fully customizable `UIActionSheet` replacement. Compatible with iOS 7 and 8.
 
 ![Screen1](https://cloud.githubusercontent.com/assets/7644394/6421975/7da04fac-bedc-11e4-9d87-59b8696a664e.gif)
 ![Screen2](https://cloud.githubusercontent.com/assets/7644394/6421813/160a4e2a-bedb-11e4-803f-a474e64f6f6a.gif)
-![untitled](https://cloud.githubusercontent.com/assets/7644394/10099348/702f0b2e-6391-11e5-9c82-dc30d84489e6.gif)
 
 
 ##How to use
